@@ -25,7 +25,7 @@ data class MovieDto (
 interface OmdbApi {
     @GET("/")
     suspend fun  searchMovies(
-        @Query("apiKey") apiKey: String,
+        @Query("apikey") apiKey: String,
         @Query("s") title: String
     ): OmdbSearchResponse
 }

@@ -110,7 +110,7 @@ fun HomeScreen(){
                 Spacer(modifier = Modifier.height(12.dp))
 
                 Button(
-                    onClick = {},
+                    onClick = {onSearchClick()},
                     modifier = Modifier.fillMaxWidth().height(48.dp),
                     enabled = query.trim().length > 3,
                     shape = RoundedCornerShape(14.dp),
